@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>For Ishu</title>
+<meta name="claude:search" content="A Pinterest-style board of gentle, encouraging notes made for Ishu after her wrestling nationals match. Masonry pin cards in soft rose, peach and sage with a heartfelt message that she did her best.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Nunito:wght@400;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf1ee;--ink:#4a2f35;--soft:#7d5a61;--c1:#f6cfd3;--c2:#fde3c8;--c3:#d9e6d3;--c4:#e6d9f0;--c5:#fff7ee;--hot:#c8455f;--card-ink:#4a2f35;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1b20;--ink:#fbe9e6;--soft:#d9b3b9;--c1:#6b3a45;--c2:#6d4a38;--c3:#44573f;--c4:#52416a;--c5:#4a3036;--hot:#ff8aa0;--card-ink:#fbe9e6}}
+:root[data-theme="dark"]{--bg:#2a1b20;--ink:#fbe9e6;--soft:#d9b3b9;--c1:#6b3a45;--c2:#6d4a38;--c3:#44573f;--c4:#52416a;--c5:#4a3036;--hot:#ff8aa0;--card-ink:#fbe9e6}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;line-height:1.6}
+header{text-align:center;padding:48px 20px 24px;max-width:640px;margin:0 auto}
+h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(2rem,7vw,3.2rem);line-height:1.15;margin:0 0 12px}
+header p{margin:0;color:var(--soft);font-size:1.05rem}
+.board{columns:2 160px;column-gap:14px;max-width:900px;margin:0 auto;padding:16px 14px 24px}
+@media(min-width:700px){.board{columns:3 220px;column-gap:18px}}
+.pin{break-inside:avoid;margin:0 0 14px;border-radius:22px;padding:22px 20px;color:var(--card-ink);position:relative;font-family:Fraunces,Georgia,serif;font-size:1.15rem;line-height:1.45;cursor:default;border:0;width:100%;text-align:left;display:block}
+@media(min-width:700px){.pin{margin-bottom:18px}}
+.pin:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.pin.big{font-size:1.45rem;padding:34px 22px}
+.pin.tall{padding-top:70px;padding-bottom:70px}
+.pin.small{font-size:1rem}
+.pin i{font-style:italic}
+.pin .by{display:block;margin-top:12px;font-family:Nunito,sans-serif;font-size:.85rem;color:var(--soft)}
+#intro{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;padding:20px;cursor:pointer;transition:opacity .9s ease}
+#intro.gone{opacity:0;pointer-events:none}
+#intro:focus-visible{outline:3px solid var(--hot);outline-offset:-6px}
+.env{position:relative;width:min(320px,82vw);height:210px;perspective:900px;filter:drop-shadow(0 14px 18px rgba(120,50,70,.22))}
+.env div{position:absolute}
+.eback{inset:0;background:#e9b0b9;border-radius:10px}
+.efront{inset:0;background:#f4cdd3;border-radius:10px;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);z-index:3}
+.eflap{top:0;left:0;right:0;height:60%;background:#eeb7c0;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s ease,z-index 0s .35s;z-index:4;border-radius:10px 10px 0 0}
+.epaper{left:8%;right:8%;top:8%;height:80%;background:#fff7ee;border-radius:8px;z-index:2;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Fraunces,Georgia,serif;font-size:1.3rem;color:#4a2f35;transition:transform .8s ease .6s}
+.eseal{top:calc(60% - 24px);left:50%;margin-left:-24px;width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0607a,#b02f4a);color:#ffe3e8;display:flex;align-items:center;justify-content:center;font-size:1.3rem;z-index:5;transition:transform .4s ease,opacity .4s ease;animation:beat 1.8s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.1)}}
+.opened .eflap{transform:rotateX(180deg);z-index:1}
+.opened .epaper{transform:translateY(-62%)}
+.opened .eseal{opacity:0;transform:scale(.4);animation:none}
+.hint{margin:0;font-family:Fraunces,Georgia,serif;font-style:italic;color:var(--soft);text-align:center}
+@media(prefers-reduced-motion:reduce){.eseal{animation:none}.eflap,.epaper{transition-duration:.01s;transition-delay:0s}}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.pin{box-shadow:0 10px 28px -12px rgba(52,42,38,.16),0 2px 6px rgba(52,42,38,.05);transition:transform .3s ease,box-shadow .3s ease}
+.pin:hover{transform:translateY(-3px);box-shadow:0 18px 34px -14px rgba(52,42,38,.22),0 4px 10px rgba(52,42,38,.06)}
+.pin::before{content:'';position:absolute;top:-9px;left:50%;width:76px;height:20px;margin-left:-38px;transform:rotate(-2deg);background:rgba(243,223,220,.88);border-left:1px dashed rgba(200,69,95,.3);border-right:1px dashed rgba(200,69,95,.3);box-shadow:0 1px 3px rgba(74,47,53,.1)}
+.pin:nth-child(even)::before{background:rgba(217,230,211,.9);transform:rotate(2.5deg);border-color:rgba(90,120,85,.3)}
+.pin:nth-child(3n)::before{display:none}
+.tag{display:block;font-family:Caveat,cursive;font-size:1.7rem;color:var(--hot);margin-bottom:4px}
+.hint{font-family:Caveat,cursive;font-style:normal;font-size:1.6rem}
+.letter .sig{font-family:Caveat,cursive;font-style:normal;font-size:1.8rem;color:var(--hot)}
+footer #msg{font-family:Caveat,cursive;font-style:normal;font-size:1.6rem}
+.again{display:block;margin:18px auto 0;background:none;border:0;font-family:Caveat,cursive;font-size:1.4rem;color:var(--hot);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.again:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.petal-layer{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.petal{position:absolute;top:-30px;border-radius:80% 0 80% 0;opacity:0;animation:petalFall linear forwards;will-change:transform,opacity}
+@keyframes petalFall{0%{transform:translate3d(0,-10px,0) rotate(0deg);opacity:0}10%{opacity:.9}85%{opacity:.85}100%{transform:translate3d(var(--drift,40px),108vh,0) rotate(var(--spin,260deg));opacity:0}}
+.flower{display:block;text-align:right;font-size:1.5rem;line-height:1;margin:-4px -2px 8px 0}
+.emoji{font-size:2.2rem;display:block;margin-bottom:6px}
+.letter{max-width:560px;margin:8px auto 0;padding:32px 24px;background:var(--c5);border-radius:28px;font-family:Fraunces,Georgia,serif;font-size:1.15rem;line-height:1.7}
+.letter p{margin:0 0 14px}
+.sig{font-style:italic;color:var(--soft);margin:0}
+.wrap{padding:0 14px}
+footer{text-align:center;padding:36px 20px 48px;color:var(--soft)}
+#hug{font:inherit;font-weight:600;color:#fff;background:var(--hot);border:0;border-radius:999px;padding:14px 28px;font-size:1rem;cursor:pointer}
+#hug:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#msg{min-height:1.6em;margin-top:14px;font-family:Fraunces,Georgia,serif;font-style:italic}
+</style>
+</head>
+<body>
+<div id="intro" role="button" tabindex="0" aria-label="Open the letter">
+<div class="env"><div class="eback"></div><div class="epaper">For Ishu 🤍</div><div class="efront"></div><div class="eflap"></div><div class="eseal">♥</div></div>
+<p class="hint">A letter for you, Ishu. Tap the seal to open.</p>
+</div>
+<div id="petals" class="petal-layer" aria-hidden="true"></div>
+<header>
+<span class="tag">🌿 just for you, today 🌿</span>
+<h1>For Ishu, from someone who’s proud of you</h1>
+<p>A little board of things I want you to remember today.</p>
+</header>
+
+<main>
+<div class="board">
+<button class="pin big" style="background:var(--c1)"><span class="flower">🌻</span>You gave it everything you had, and that is never a loss.</button>
+<button class="pin small" style="background:var(--c3)"><span class="flower">🪻</span><span class="emoji">🌸</span>Making it to nationals already puts you among the best.</button>
+<button class="pin tall" style="background:var(--c4)"><span class="flower">🌷</span><i>One match doesn’t get to decide who you are.</i></button>
+<button class="pin" style="background:var(--c2)"><span class="flower">🌼</span>It’s okay to be sad. It means you cared so much.</button>
+<button class="pin big" style="background:var(--c5)"><span class="flower">🌹</span><span class="emoji">🤍</span>The early mornings, the sore muscles, the hard practices. All of that was real, and it’s all still yours.</button>
+<button class="pin small" style="background:var(--c1)"><span class="flower">🪷</span>Rest today. Cry if you need to. Eat something yummy.</button>
+<button class="pin tall" style="background:var(--c3)"><span class="flower">🌻</span>Strong girls fall, breathe, and get back on the mat. <i>You always do.</i></button>
+<button class="pin" style="background:var(--c4)"><span class="flower">🪻</span><span class="emoji">✨</span>I saw how hard you worked. Nothing about that was wasted.</button>
+<button class="pin small" style="background:var(--c2)"><span class="flower">💐</span>Your best was enough today. Truly.</button>
+<button class="pin big" style="background:var(--c1)"><span class="flower">🌸</span>Proud of you doesn’t depend on the score.</button>
+</div>
+
+<div class="wrap">
+<div class="letter">
+<p>Dear Ishu,</p>
+<p>I know today didn’t end the way you hoped. I’m not going to tell you it doesn’t hurt, because it does, and that’s allowed.</p>
+<p>But I want you to hear this clearly: you gave your best. You stepped onto that mat at nationals, which takes courage most people never find. You are strong, you are brave, and you are so much more than one match.</p>
+<p>I want you to remember that stepping onto that mat took real courage. Nationals is not a place people just wander into. You earned your spot, and you walked out there anyway, knowing it could go either way. That is brave, Ishu, and nobody can take that from you.</p>
+<p>You are strong, and not only on the mat. You are strong in the way you keep going when things are hard, and in the way you will get back up from this. It’s okay if you don’t feel that way today.</p>
+<p>It doesn’t hurt because you did something wrong. It hurts because this mattered to you, and that is allowed. Let yourself feel it. Be sad, be quiet, be tired. You don’t have to be okay right away.</p>
+<p>You gave your best, and your best is enough. Not the score, not the result. You.</p>
+<p>Be gentle with yourself today. Rest, drink some water, eat something you love, and let the people who love you take care of you. Whenever you’re ready, the mat will be waiting, and so will I.</p>
+<p>You are so much more than one match, Ishu. Always remember that.</p>
+<p class="sig">With so much love and pride. 🌻</p>
+</div>
+</div>
+</main>
+
+<footer>
+<button id="hug">Send me a hug</button>
+<div id="msg" aria-live="polite"></div>
+<button class="again" id="again" type="button">let the petals fall again</button>
+</footer>
+
+<script>
+var intro=document.getElementById('intro'),busy=false;
+function openLetter(){
+  if(busy)return;busy=true;
+  intro.classList.add('opened');
+  setTimeout(function(){intro.classList.add('gone');},2000);
+  setTimeout(function(){intro.style.display='none';},3000);
+  setTimeout(function(){petals(28);},1800);
+}
+intro.addEventListener('click',openLetter);
+intro.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+var lines=["Sending you the biggest, warmest hug. 🤍","You are so loved, Ishu.","Champion energy, always.","Proud of you. Always, always."];
+var n=0;
+var layer=document.getElementById('petals');
+var tints=['#f3b9c2','#f6cfd3','#fde3c8','#e8c9e8','#f9d9de'];
+function petals(count){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  for(var i=0;i<count;i++){
+    (function(){
+      var s=document.createElement('span');
+      var w=10+Math.random()*9,dur=7+Math.random()*6;
+      s.className='petal';
+      s.style.left=(Math.random()*100)+'vw';
+      s.style.width=w+'px';
+      s.style.height=(w*1.35)+'px';
+      s.style.background=tints[Math.floor(Math.random()*tints.length)];
+      s.style.setProperty('--drift',(Math.random()*160-80)+'px');
+      s.style.setProperty('--spin',(Math.random()*500-250)+'deg');
+      s.style.animationDuration=dur+'s';
+      s.style.animationDelay=(Math.random()*3)+'s';
+      layer.appendChild(s);
+      setTimeout(function(){s.remove();},(dur+3.2)*1000);
+    })();
+  }
+}
+document.getElementById('again').addEventListener('click',function(){petals(26);});
+document.getElementById('hug').addEventListener('click',function(){
+  document.getElementById('msg').textContent=lines[n%lines.length];n++;petals(12);
+});
+</script>
+</body>
+</html>
